@@ -4,7 +4,6 @@ requests
 pycryptodome
 protobuf==5.29.5
 protobuf-decoder
-blackboxprotobuf
 colorama
 google-play-scraper
 urllib3
